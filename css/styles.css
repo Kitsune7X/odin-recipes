@@ -1,0 +1,78 @@
+html {
+    font-family: "Delius", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #F1DEBB;
+}
+
+header a {
+    display: flex;
+    justify-content: end;
+    transition: .3s;
+}
+
+header a:hover {
+    color: #3c3d37;
+    transition: .3s;
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.flex {
+    display: flex;
+    justify-content: center;
+}
+
+#description {
+    padding-bottom: 20px;
+    border-bottom: 2px solid #000000;
+    max-width: 500px;
+}
+
+.imgGallery {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.center {
+    text-align: center;
+}
+
+.recipes {
+    max-width: 300px;
+    margin: 70px auto 0 auto;
+}
+
+.recipes li {
+    margin-bottom: 20px;
+}
+.recipes li a {
+    font-size: 25px;
+    transition: .3s;    
+}
+
+.recipes li a:hover {
+    color: #3c3d37;
+    transition: .3s;
+}
+
+.ingredients {
+    max-width: 500px;
+    margin: 0 auto;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #000000;
+}
+
+.steps {
+    max-width: 500px;
+    margin: 0 auto;
+    margin-bottom: 70px;
+}
